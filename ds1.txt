@@ -1,0 +1,35 @@
+import numpy as np
+
+# Create a vector (1-D array)
+vector = np.array([10, 20, 30, 40, 50])
+print("Original Vector:", vector)
+
+# --- Indexing ---
+print("\nIndexing Examples:")
+print("First element:", vector[0])
+print("Last element:", vector[-1])
+print("Element at index 2:", vector[2])
+
+# --- Slicing ---
+print("\nSlicing Examples:")
+print("First three elements:", vector[:3])
+print("Elements from index 2 to end:", vector[2:])
+print("Alternate elements:", vector[::2])
+
+# --- Vector Operations ---
+print("\nVector Operations:")
+print("Vector + 5:", vector + 5)              # Add scalar
+print("Vector * 2:", vector * 2)              # Multiply scalar
+print("Vector squared:", vector ** 2)         # Power
+print("Sum of elements:", np.sum(vector))
+print("Mean of vector:", np.mean(vector))
+print("Max value:", np.max(vector))
+print("Min value:", np.min(vector))
+
+# --- Vector arithmetic with another vector ---
+vector2 = np.array([5, 10, 15, 20, 25])
+print("\nSecond Vector:", vector2)
+print("Addition:", vector + vector2)
+print("Subtraction:", vector - vector2)
+print("Multiplication:", vector * vector2)
+print("Division:", vector / vector2)

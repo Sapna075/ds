@@ -1,0 +1,16 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Read CSV file
+data = pd.read_csv("school_grants.csv")
+
+# Display first few rows
+print("Data from school_grants.csv:\n")
+print(data.head())
+
+# Create histogram (assuming file has a numeric column named 'Grant Amount')
+plt.hist(data["Grant Amount"], bins=10, edgecolor='black')
+plt.title("Histogram of School Grants")
+plt.xlabel("Grant Amount")
+plt.ylabel("Frequency")
+plt.show()

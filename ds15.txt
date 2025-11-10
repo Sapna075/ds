@@ -1,0 +1,25 @@
+import pandas as pd
+from mlxtend.frequent_patterns import apriori, association_rules
+
+# Create sample transaction dataset
+dataset = [
+    ['milk', 'bread', 'nuts', 'apple'],
+    ['milk', 'bread', 'nuts'],
+    ['milk', 'bread'],
+    ['bread', 'apple'],
+    ['milk', 'apple'],
+]
+
+# Convert to one-hot encoded DataFrame
+from mlxtend.preprocessing import TransactionEncoder
+te = TransactionEncoder()
+te_ary = te.fit(dataset).transform(dataset)
+df = pd.DataFrame(te_ary, columns=te.columns_)
+
+# Apply Apriori Algorithm
+frequent_items = apriori(df, min_support=0.4, use_colnames=True)
+print("Frequent Itemsets:\n", frequent_items)
+
+# Generate Association Rules
+rules = association_rules(frequent_items, metric="lift", min_threshold=1.0)
+print("\nAssociation Rules:\n", rules[['antecedents', 'consequents', 'support', 'confidence', 'lift']])

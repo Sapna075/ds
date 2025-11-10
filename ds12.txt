@@ -1,0 +1,16 @@
+import matplotlib.pyplot as plt
+
+# Pen prices (in ₹ or $)
+prices = [10, 15, 20, 25, 30, 35]
+
+# Quantity sold per day
+quantity_sold = [80, 70, 60, 40, 35, 25]
+
+# Create scatter plot
+plt.scatter(prices, quantity_sold, color='blue', marker='o')
+
+plt.title("Relationship between Pen Price and Quantity Sold")
+plt.xlabel("Price of Pen")
+plt.ylabel("Quantity Sold per Day")
+plt.grid(True)
+plt.show()

@@ -1,0 +1,18 @@
+import pandas as pd
+
+# Create data dictionary
+data = {
+    'Name': ['Saniya', 'Manju', 'Kirti', 'Pravin'],
+    'Age': [48, 33, 39, 28],
+    'Designation': ['Manager', 'Accountant', 'Team Leader', 'Clerk']
+}
+
+# Create DataFrame
+df = pd.DataFrame(data)
+print("Original DataFrame:\n")
+print(df)
+
+# Sort DataFrame by Age (ascending order)
+sorted_df = df.sort_values(by='Age', ascending=True)
+print("\nDataFrame Sorted by Age (Ascending Order):\n")
+print(sorted_df)

@@ -1,0 +1,45 @@
+# Program to create list data structure and perform various operations
+
+# Creating a list
+cities = ["London", "Berlin", "Madrid", "Rome"]
+print("Original List:", cities)
+
+# --- Accessing elements ---
+print("\nAccessing Elements:")
+print("First city:", cities[0])
+print("Last city:", cities[-1])
+
+# --- Adding elements ---
+cities.append("Paris")
+print("\nAfter Appending 'Paris':", cities)
+
+cities.insert(2, "Lisbon")
+print("After Inserting 'Lisbon' at index 2:", cities)
+
+# --- Removing elements ---
+cities.remove("Berlin")
+print("\nAfter Removing 'Berlin':", cities)
+
+popped_city = cities.pop()  # Removes last element
+print("After Popping Last City:", cities)
+print("Popped City:", popped_city)
+
+# --- Updating element ---
+cities[1] = "Amsterdam"
+print("\nAfter Updating second element to 'Amsterdam':", cities)
+
+# --- Slicing ---
+print("\nSlicing Operations:")
+print("First 3 cities:", cities[:3])
+print("Last 2 cities:", cities[-2:])
+
+# --- Sorting and Reversing ---
+cities.sort()
+print("\nSorted List:", cities)
+
+cities.reverse()
+print("Reversed List:", cities)
+
+# --- Length and Count ---
+print("\nLength of List:", len(cities))
+print("Count of 'Rome':", cities.count("Rome"))

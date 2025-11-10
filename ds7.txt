@@ -1,0 +1,23 @@
+import numpy as np
+
+# Create arrays
+arr = np.array([10, 20, 30, 40, 50])
+print("Original Array:", arr)
+
+# Basic operations
+print("\nArray + 5:", arr + 5)
+print("Array * 2:", arr * 2)
+print("Square of each element:", np.square(arr))
+
+# Statistical functions
+print("\nSum of array:", np.sum(arr))
+print("Mean of array:", np.mean(arr))
+print("Max value:", np.max(arr))
+print("Min value:", np.min(arr))
+print("Standard Deviation:", np.std(arr))
+
+# Multi-dimensional array
+matrix = np.array([[1, 2, 3],
+                   [4, 5, 6]])
+print("\n2D Array (Matrix):\n", matrix)
+print("Transpose of Matrix:\n", matrix.T)

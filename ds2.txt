@@ -1,0 +1,32 @@
+import numpy as np
+
+# Create two matrices
+A = np.array([[1, 2, 3],
+              [4, 5, 6],
+              [7, 8, 9]])
+
+B = np.array([[9, 8, 7],
+              [6, 5, 4],
+              [3, 2, 1]])
+
+print("Matrix A:\n", A)
+print("Matrix B:\n", B)
+
+# --- Basic Operations ---
+print("\nMatrix Addition:\n", A + B)
+print("Matrix Subtraction:\n", A - B)
+print("Element-wise Multiplication:\n", A * B)
+print("Element-wise Division:\n", A / B)
+
+# --- Matrix Multiplication (Dot Product) ---
+print("\nMatrix Multiplication (Dot Product):\n", np.dot(A, B))
+
+# --- Scalar operations ---
+print("\nMatrix A multiplied by scalar 2:\n", A * 2)
+
+# --- Transpose and statistics ---
+print("\nTranspose of A:\n", A.T)
+print("Sum of elements in A:", np.sum(A))
+print("Mean of matrix A:", np.mean(A))
+print("Maximum in A:", np.max(A))
+print("Minimum in A:", np.min(A))

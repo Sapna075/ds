@@ -1,0 +1,20 @@
+import numpy as np
+
+# Given speed data
+speed = [99, 86, 87, 88, 111, 86, 103, 87, 94, 78, 77, 85, 86]
+
+# Mean
+mean_value = np.mean(speed)
+
+# Median
+median_value = np.median(speed)
+
+# Mode (manual calculation)
+unique_values, counts = np.unique(speed, return_counts=True)
+max_count_index = np.argmax(counts)
+mode_value = unique_values[max_count_index]
+
+print("Speed Data:", speed)
+print("\nMean of Speeds:", mean_value)
+print("Median of Speeds:", median_value)
+print("Mode of Speeds:", mode_value, "(Count:", counts[max_count_index], ")")

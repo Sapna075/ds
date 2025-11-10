@@ -1,0 +1,16 @@
+import pandas as pd
+
+# --- Import CSV file ---
+csv_data = pd.read_csv("sample1.csv")
+print("Data from CSV file:\n")
+print(csv_data)
+
+# --- Import Excel file ---
+excel_data = pd.read_excel("sample1.xlsx")
+print("\nData from Excel file:\n")
+print(excel_data)
+
+# --- Import TXT file ---
+txt_data = pd.read_csv("sample1.txt", delimiter='\t')  # assuming tab-separated
+print("\nData from TXT file:\n")
+print(txt_data)

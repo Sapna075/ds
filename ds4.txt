@@ -1,0 +1,19 @@
+# Program to create a simple dataset and store it in a dictionary
+
+# Creating a dataset
+dataset = {
+    "Name": ["London", "Berlin", "Madrid", "Rome"],
+    "Population": [8615246, 3562166, 3165235, 2874038],
+    "Country": ["England", "Germany", "Spain", "Italy"]
+}
+
+# Display the dataset
+print("Simple Dataset:\n")
+for i in range(len(dataset["Name"])):
+    print(f"City: {dataset['Name'][i]}, Population: {dataset['Population'][i]}, Country: {dataset['Country'][i]}")
+
+# --- Accessing specific data ---
+print("\nAccessing Specific Data:")
+print("Names of cities:", dataset["Name"])
+print("Population of Berlin:", dataset["Population"][1])
+print("Country of Madrid:", dataset["Country"][2])

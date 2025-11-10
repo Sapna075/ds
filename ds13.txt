@@ -1,0 +1,26 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Read data from CSV
+data = pd.read_csv("sample.csv")
+
+print("Data from sample.csv:\n")
+print(data.head())
+
+# Assume columns: 'Product' and 'Sales'
+plt.bar(data["Product"], data["Sales"], color='orange')
+
+plt.title("Bar Chart - Product Sales")
+plt.xlabel("Product")
+plt.ylabel("Sales")
+plt.show()
+
+
+
+csv.file contains 
+
+Product,Sales
+Pen,100
+Pencil,150
+Notebook,120
+Eraser,90
